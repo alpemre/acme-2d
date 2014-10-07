@@ -1,0 +1,6 @@
+#ifndef COORD2D_H_INCLUDED
+#define COORD2D_H_INCLUDED
+
+
+
+#endif // COORD2D_H_INCLUDED

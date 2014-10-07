@@ -1,0 +1,16 @@
+Set below number to 1 to see inputs on stdout or to 0 to stay silent. #ECHO:
+1
+Name of the file containing the geometry points (in simple VTK format) #geometryFile:
+naca0012.vtk
+The size of the largest cell #rootDimension:
+4.0
+The number of divisions to generate a uniform mesh. Must be a positive integer #uniformDivision:
+7
+The X offset to replace the geometry in the domain. Set to 0 for no offset #geometryOffset[0]:
+2.0
+The Y offset to replace the geometry in the domain. Set to 0 for no offset #geometryOffset[1]:
+2.0
+Positive scaling factor to resize the geometry. Set to 1 for no scaling #geometryScale:
+1
+Angle in degrees to rotate the geometry. Set to 0 for no scaling #geometryAngle:
+0
