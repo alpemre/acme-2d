@@ -1,6 +1,10 @@
 #ifndef COORD2D_H_INCLUDED
 #define COORD2D_H_INCLUDED
 
+/**
+ * 2D node coordinates to be used by other classes
+ */
+
 class coord2D
 {
     protected:
