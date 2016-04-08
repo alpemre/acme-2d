@@ -6,7 +6,7 @@ for the mesh but there is still a lot of things to do.
 
 ## Current Capabilities
 * Uniform mesh generation to desired depth
-* Import geometry as a polygon
+* Import geometry as vtk polygons
 * Export mesh in vtk format using vtk library
 * Cut-cell determination algorithm (in/out test)
 
