@@ -14,3 +14,7 @@ for the mesh but there is still a lot of things to do.
 * Geometric and solution refinement
 * Improvement of data structures
 * Data-parallel distribution of the mesh
+
+## Examples
+Here is an example showing the useful parts of the cut cells.
+![meshNaca0012.png](https://bitbucket.org/repo/ynKpBX/images/1900386198-meshNaca0012.png)
