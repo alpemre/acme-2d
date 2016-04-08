@@ -1,6 +1,6 @@
 # README #
 
-### 2d Automatic Cartesian Mesh Generator
+# 2d Automatic Cartesian Mesh Generator
 
 This is a code to generate cartesian meshes based on quadtree data strucure
 and simple cut cells on the solid boundaries. I generated a nice data structure
@@ -15,4 +15,4 @@ for the mesh but there is still a lot of things to do.
 ### Soon to be added
 * Geometric and solution refinement
 * Improvement of data structures
-* Data-parallel distribution of the mesh 
+* Data-parallel distribution of the mesh
